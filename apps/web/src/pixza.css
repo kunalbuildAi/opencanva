@@ -1,0 +1,929 @@
+/* --------------------------------------------------
+   Pixza UI System
+   Header, Studio Lab, Feature Matrix, Feed, Pricing & Cinematic Footer
+   Harmonized with the site's clean white / dark-ink editorial palette
+   -------------------------------------------------- */
+
+/* ---------------- Floating Pill Header ---------------- */
+
+.pixza-header {
+  position: fixed;
+  top: 20px;
+  left: 0;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 1000;
+  pointer-events: none;
+  padding: 0 20px;
+}
+
+.pixza-nav {
+  pointer-events: auto;
+  display: flex;
+  align-items: center;
+  gap: clamp(16px, 2.5vw, 36px);
+  padding: 8px 16px 8px 20px;
+  background: rgba(255, 255, 255, 0.85);
+  backdrop-filter: blur(24px) saturate(180%);
+  -webkit-backdrop-filter: blur(24px) saturate(180%);
+  border: 1px solid rgba(0, 0, 0, 0.08);
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.06), 0 1px 2px rgba(0, 0, 0, 0.04);
+  border-radius: 999px;
+  transition: all 0.3s ease;
+}
+
+.pixza-logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: #111111;
+  font-weight: 600;
+  font-size: 15px;
+  letter-spacing: -0.01em;
+}
+
+.pixza-logo__icon {
+  width: 20px;
+  height: 20px;
+  color: #111111;
+  transition: transform 0.5s cubic-bezier(0.2, 0.8, 0.2, 1);
+}
+
+.pixza-logo:hover .pixza-logo__icon {
+  transform: rotate(90deg);
+}
+
+.pixza-nav__links {
+  display: flex;
+  align-items: center;
+  gap: clamp(14px, 1.8vw, 24px);
+}
+
+.pixza-nav__links a {
+  font-size: 13.5px;
+  font-weight: 500;
+  color: rgba(17, 17, 17, 0.72);
+  text-decoration: none;
+  transition: color 0.2s ease, opacity 0.2s ease;
+  white-space: nowrap;
+
+  &:hover {
+    color: #000000;
+    opacity: 1;
+  }
+}
+
+.pixza-nav__cta {
+  display: inline-flex;
+  align-items: center;
+  padding: 8px 18px;
+  font-size: 13px;
+  font-weight: 600;
+  color: #ffffff !important;
+  background: #111111;
+  border-radius: 999px;
+  text-decoration: none;
+  transition: all 0.25s ease;
+
+  &:hover {
+    background: #000000;
+    transform: translateY(-1px);
+    box-shadow: 0 6px 16px rgba(0, 0, 0, 0.15);
+  }
+}
+
+/* ---------------- Institutional Grade Features Showcase (Matches Reference Screenshot) ---------------- */
+
+.pixza-showcase-section {
+  position: relative;
+  z-index: 5;
+  padding: clamp(24px, 3.5vw, 56px);
+  background: #fafafa;
+}
+
+.pixza-showcase-frame {
+  position: relative;
+  border-radius: 36px;
+  overflow: hidden;
+  min-height: 86vh;
+  box-shadow: 0 24px 64px rgba(0, 0, 0, 0.12);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding: clamp(36px, 5vw, 64px);
+  box-sizing: border-box;
+}
+
+.pixza-showcase-bg {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+}
+
+.pixza-showcase-bg img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+  display: block;
+}
+
+.pixza-showcase-scrim {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(180deg, rgba(0, 0, 0, 0.48) 0%, rgba(0, 0, 0, 0.16) 42%, rgba(0, 0, 0, 0.65) 100%);
+}
+
+.pixza-showcase-header {
+  position: relative;
+  z-index: 2;
+  max-width: 700px;
+}
+
+.pixza-showcase-eyebrow {
+  display: block;
+  font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  font-size: 15px;
+  font-weight: 500;
+  letter-spacing: -0.01em;
+  color: rgba(255, 255, 255, 0.95);
+  margin-bottom: 16px;
+}
+
+.pixza-showcase-title {
+  font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  font-size: clamp(38px, 5.4vw, 74px);
+  font-weight: 500;
+  line-height: 1.05;
+  letter-spacing: -0.035em;
+  color: #ffffff;
+  margin: 0;
+  text-shadow: 0 4px 16px rgba(0, 0, 0, 0.25);
+}
+
+/* Bottom Cards Carousel */
+.pixza-cards-carousel {
+  position: relative;
+  z-index: 2;
+  width: 100%;
+  margin-top: clamp(60px, 12vh, 140px);
+}
+
+.pixza-cards-track {
+  display: flex;
+  align-items: flex-end;
+  gap: 16px;
+  overflow-x: auto;
+  scrollbar-width: none;
+  padding-bottom: 24px;
+}
+
+.pixza-cards-track::-webkit-scrollbar {
+  display: none;
+}
+
+.pixza-feature-card {
+  transition: all 0.45s cubic-bezier(0.2, 0.8, 0.2, 1);
+  box-sizing: border-box;
+}
+
+/* Collapsed Frosted Glass Card */
+.pixza-feature-card.collapsed {
+  width: clamp(165px, 13.5vw, 195px);
+  height: 200px;
+  flex-shrink: 0;
+  background: rgba(255, 255, 255, 0.16);
+  backdrop-filter: blur(24px);
+  -webkit-backdrop-filter: blur(24px);
+  border: 1px solid rgba(255, 255, 255, 0.26);
+  border-radius: 22px;
+  padding: 24px 20px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  color: #ffffff;
+  cursor: pointer;
+}
+
+.pixza-feature-card.collapsed:hover {
+  background: rgba(255, 255, 255, 0.26);
+  transform: translateY(-4px);
+  border-color: rgba(255, 255, 255, 0.4);
+}
+
+.pixza-feature-card.collapsed .card-expanded-content {
+  display: none;
+}
+
+.pixza-feature-card.collapsed .card-icon {
+  color: rgba(255, 255, 255, 0.95);
+  display: flex;
+  align-items: center;
+}
+
+.pixza-feature-card.collapsed .card-collapsed-label {
+  font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+  font-size: 13.5px;
+  font-weight: 500;
+  line-height: 1.35;
+  color: #ffffff;
+  letter-spacing: -0.01em;
+}
+
+/* Active Expanded White Card (Matches reference screenshot) */
+.pixza-feature-card.active.expanded {
+  width: min(510px, 92vw);
+  height: auto;
+  min-height: 235px;
+  flex-shrink: 0;
+  background: #ffffff;
+  color: #111111;
+  border-radius: 26px;
+  box-shadow: 0 24px 50px rgba(0, 0, 0, 0.28), 0 4px 12px rgba(0, 0, 0, 0.12);
+  padding: clamp(24px, 2.5vw, 32px);
+  cursor: default;
+}
+
+.pixza-feature-card.active.expanded .card-icon,
+.pixza-feature-card.active.expanded .card-collapsed-label {
+  display: none;
+}
+
+.pixza-feature-card.active.expanded .card-expanded-content {
+  display: flex;
+  flex-direction: column;
+}
+
+.expanded-top-icon {
+  margin-bottom: 16px;
+  color: #111111;
+  display: flex;
+  align-items: center;
+}
+
+.expanded-title {
+  font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+  font-size: clamp(17px, 1.4vw, 19.5px);
+  font-weight: 700;
+  color: #111111;
+  margin: 0 0 8px 0;
+  letter-spacing: -0.02em;
+}
+
+.expanded-desc {
+  font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+  font-size: 13.5px;
+  line-height: 1.55;
+  color: #555555;
+  margin: 0 0 20px 0;
+  letter-spacing: -0.005em;
+}
+
+.expanded-divider {
+  height: 1px;
+  background: rgba(0, 0, 0, 0.1);
+  margin-bottom: 16px;
+}
+
+.expanded-logos {
+  display: flex;
+  align-items: center;
+  gap: 28px;
+  font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+}
+
+.expanded-logos .logo-item {
+  color: #111111;
+  display: inline-flex;
+  align-items: center;
+}
+
+.logo-bny {
+  font-weight: 800;
+  font-size: 14.5px;
+  letter-spacing: -0.02em;
+  color: #111111;
+  gap: 3px;
+}
+
+.logo-bny .bny-arrow {
+  font-weight: 900;
+  font-size: 16px;
+  line-height: 1;
+}
+
+.logo-coinbase {
+  font-weight: 700;
+  font-size: 15.5px;
+  letter-spacing: -0.03em;
+  color: #111111;
+}
+
+.logo-stonex {
+  font-size: 15px;
+  font-weight: 600;
+  color: #111111;
+  letter-spacing: -0.01em;
+}
+
+.logo-stonex b {
+  font-weight: 800;
+}
+
+/* Bottom Controls */
+.pixza-showcase-bottom-controls {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-top: 10px;
+}
+
+.pixza-showcase-progress {
+  width: 110px;
+  height: 3px;
+  background: rgba(255, 255, 255, 0.32);
+  border-radius: 999px;
+  overflow: hidden;
+}
+
+.pixza-showcase-progress-fill {
+  height: 100%;
+  background: #ffffff;
+  border-radius: 999px;
+  transition: width 0.35s ease;
+}
+
+.pixza-showcase-nav-btns {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.pixza-showcase-arrow {
+  width: 38px;
+  height: 38px;
+  border-radius: 10px;
+  border: 1px solid rgba(255, 255, 255, 0.22);
+  background: rgba(255, 255, 255, 0.16);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  color: #ffffff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.pixza-showcase-arrow:hover {
+  background: rgba(255, 255, 255, 0.32);
+  transform: scale(1.05);
+}
+
+.pixza-showcase-arrow:active {
+  transform: scale(0.96);
+}
+
+/* ---------------- Feature Matrix Section ---------------- */
+
+.pixza-features {
+  position: relative;
+  z-index: 5;
+  padding: clamp(80px, 12vh, 140px) clamp(20px, 5vw, 80px);
+  background: #ffffff;
+  color: #111111;
+}
+
+.pixza-features__header {
+  max-width: 760px;
+  margin: 0 auto clamp(48px, 8vh, 80px);
+  text-align: center;
+}
+
+.pixza-features__badge {
+  display: inline-block;
+  font-size: 11px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.2em;
+  color: #777777;
+  margin-bottom: 16px;
+}
+
+.pixza-features__title {
+  font-family: var(--font-secondary, Times, serif);
+  font-size: clamp(32px, 5vw, 64px);
+  font-weight: 400;
+  line-height: 1.15;
+  letter-spacing: -0.02em;
+}
+
+.pixza-features__desc {
+  margin-top: 18px;
+  font-size: clamp(15px, 1.2vw, 17px);
+  line-height: 1.6;
+  color: #666666;
+}
+
+.pixza-features__grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  gap: clamp(20px, 3vw, 36px);
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.pixza-card {
+  padding: clamp(32px, 4vw, 48px);
+  background: #fafafa;
+  border: 1px solid rgba(0, 0, 0, 0.06);
+  border-radius: 20px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.02);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+
+  &:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.06);
+    background: #ffffff;
+  }
+}
+
+.pixza-card__icon {
+  width: 44px;
+  height: 44px;
+  border-radius: 12px;
+  background: #ffffff;
+  border: 1px solid rgba(0, 0, 0, 0.06);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 24px;
+  color: #111111;
+}
+
+.pixza-card__title {
+  font-family: var(--font-secondary, Times, serif);
+  font-size: clamp(20px, 2vw, 26px);
+  font-weight: 500;
+  margin-bottom: 12px;
+  letter-spacing: -0.01em;
+}
+
+.pixza-card__text {
+  font-size: 14.5px;
+  line-height: 1.65;
+  color: #555555;
+}
+
+/* ---------------- Community Creations Stream Section ---------------- */
+
+.pixza-stream {
+  position: relative;
+  z-index: 5;
+  padding: clamp(80px, 12vh, 120px) clamp(20px, 5vw, 80px);
+  background: #fafafa;
+  color: #111111;
+  border-top: 1px solid rgba(0, 0, 0, 0.05);
+}
+
+.pixza-stream__header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  flex-wrap: wrap;
+  gap: 24px;
+  max-width: 1200px;
+  margin: 0 auto clamp(36px, 6vh, 60px);
+}
+
+.pixza-stream__title {
+  font-family: var(--font-secondary, Times, serif);
+  font-size: clamp(30px, 4vw, 52px);
+  font-weight: 400;
+  letter-spacing: -0.02em;
+}
+
+.pixza-stream__desc {
+  color: #666666;
+  font-size: 15px;
+  margin-top: 8px;
+}
+
+.pixza-stream__grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 24px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.pixza-stream__item {
+  position: relative;
+  border-radius: 16px;
+  overflow: hidden;
+  aspect-ratio: 1;
+  background: #f0f0f0;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.05);
+  cursor: pointer;
+
+  &:hover .pixza-stream__info {
+    opacity: 1;
+    transform: translateY(0);
+  }
+
+  &:hover img {
+    transform: scale(1.06);
+  }
+}
+
+.pixza-stream__item img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.5s cubic-bezier(0.2, 0.8, 0.2, 1);
+}
+
+.pixza-stream__info {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  padding: 20px;
+  background: linear-gradient(to top, rgba(0, 0, 0, 0.8) 0%, rgba(0, 0, 0, 0.2) 60%, transparent 100%);
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  opacity: 0;
+  transform: translateY(8px);
+  transition: all 0.3s ease;
+  color: #ffffff;
+}
+
+.pixza-stream__prompt {
+  font-size: 13px;
+  line-height: 1.45;
+  font-weight: 400;
+  margin-bottom: 12px;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+.pixza-stream__btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 11px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  padding: 6px 14px;
+  background: rgba(255, 255, 255, 0.25);
+  backdrop-filter: blur(8px);
+  border-radius: 999px;
+  color: #fff;
+  border: 1px solid rgba(255, 255, 255, 0.4);
+  width: fit-content;
+}
+
+/* ---------------- Pricing Section ---------------- */
+
+.pixza-pricing {
+  position: relative;
+  z-index: 5;
+  padding: clamp(80px, 12vh, 140px) clamp(20px, 5vw, 80px);
+  background: #ffffff;
+  color: #111111;
+  text-align: center;
+}
+
+.pixza-pricing__header {
+  max-width: 680px;
+  margin: 0 auto clamp(48px, 8vh, 72px);
+}
+
+.pixza-pricing__grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 28px;
+  max-width: 1140px;
+  margin: 0 auto;
+  text-align: left;
+}
+
+.pixza-price-card {
+  background: #ffffff;
+  border: 1px solid rgba(0, 0, 0, 0.08);
+  border-radius: 24px;
+  padding: clamp(32px, 4vw, 44px);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.03);
+  transition: all 0.3s ease;
+
+  &.featured {
+    border-color: #111111;
+    box-shadow: 0 20px 50px rgba(0, 0, 0, 0.08);
+    position: relative;
+  }
+}
+
+.pixza-price-card__badge {
+  position: absolute;
+  top: -12px;
+  right: 28px;
+  background: #111111;
+  color: #ffffff;
+  font-size: 11px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+  padding: 4px 12px;
+  border-radius: 999px;
+}
+
+.pixza-price-card__plan {
+  font-size: 18px;
+  font-weight: 600;
+  margin-bottom: 8px;
+}
+
+.pixza-price-card__price {
+  font-size: clamp(36px, 4vw, 48px);
+  font-weight: 700;
+  margin-bottom: 4px;
+}
+
+.pixza-price-card__period {
+  font-size: 13px;
+  color: #777777;
+  margin-bottom: 24px;
+}
+
+.pixza-price-card__features {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-bottom: 32px;
+  padding: 0;
+}
+
+.pixza-price-card__features li {
+  font-size: 14px;
+  color: #555555;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.pixza-price-card__features li::before {
+  content: "✓";
+  color: #111111;
+  font-weight: bold;
+}
+
+.pixza-price-card__btn {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+  padding: 12px 24px;
+  border-radius: 999px;
+  border: 1px solid #111111;
+  background: #ffffff;
+  color: #111111;
+  font-weight: 600;
+  font-size: 14px;
+  text-decoration: none;
+  transition: all 0.2s ease;
+
+  &.featured {
+    background: #111111;
+    color: #ffffff;
+    border-color: #111111;
+
+    &:hover {
+      background: #333333;
+      border-color: #333333;
+    }
+  }
+
+  &:hover {
+    background: #111111;
+    color: #ffffff;
+  }
+}
+
+/* ---------------- Cinematic Footer Section (Harmonized with Site Colors) ---------------- */
+
+.pixza-footer {
+  position: relative;
+  z-index: 10;
+  min-height: 100vh;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding: clamp(48px, 6vh, 80px) clamp(24px, 5vw, 72px) clamp(32px, 4vh, 48px);
+  background-color: #ffffff;
+  color: #111111;
+  overflow: hidden;
+  border-top: 1px solid rgba(0, 0, 0, 0.08);
+}
+
+.pixza-footer__bg {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 1;
+  pointer-events: none;
+}
+
+.pixza-footer__bg img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center bottom;
+  opacity: 0.15;
+  filter: contrast(1.1) grayscale(30%);
+}
+
+.pixza-footer__overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 2;
+  background: linear-gradient(to bottom, #ffffff 0%, rgba(255, 255, 255, 0.75) 40%, #ffffff 100%);
+  pointer-events: none;
+}
+
+/* Top bar inside footer */
+.pixza-footer__top {
+  position: relative;
+  z-index: 3;
+  display: flex;
+  justify-content: center;
+  width: 100%;
+}
+
+.pixza-footer__pill {
+  display: flex;
+  align-items: center;
+  gap: clamp(16px, 2.5vw, 32px);
+  padding: 10px 24px;
+  background: rgba(255, 255, 255, 0.85);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  border: 1px solid rgba(0, 0, 0, 0.08);
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.03);
+  border-radius: 999px;
+  font-size: 14px;
+}
+
+.pixza-footer__pill a {
+  color: #555555;
+  text-decoration: none;
+  font-weight: 500;
+  transition: color 0.2s ease;
+
+  &:hover {
+    color: #000000;
+  }
+}
+
+/* Main Content Area */
+.pixza-footer__body {
+  position: relative;
+  z-index: 3;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: end;
+  gap: clamp(32px, 6vw, 80px);
+  margin-top: auto;
+  margin-bottom: clamp(48px, 8vh, 96px);
+}
+
+.pixza-footer__brand {
+  display: flex;
+  flex-direction: column;
+}
+
+.pixza-footer__title {
+  font-family: var(--font-secondary, Times, serif);
+  font-size: clamp(44px, 7vw, 92px);
+  font-weight: 400;
+  line-height: 1.05;
+  letter-spacing: -0.03em;
+  color: #111111;
+}
+
+.pixza-footer__subtitle {
+  font-family: var(--font-secondary, Times, serif);
+  font-size: clamp(26px, 4vw, 56px);
+  font-weight: 300;
+  line-height: 1.2;
+  letter-spacing: -0.02em;
+  color: #666666;
+  margin-top: 6px;
+}
+
+.pixza-footer__right {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 24px;
+}
+
+.pixza-pill-btn {
+  display: inline-flex;
+  align-items: center;
+  padding: 12px 32px;
+  border-radius: 999px;
+  border: 1px solid #111111;
+  background: #111111;
+  color: #ffffff;
+  font-size: 14px;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+  text-decoration: none;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.12);
+
+  &:hover {
+    background: #000000;
+    transform: translateY(-2px);
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.2);
+  }
+}
+
+.pixza-footer__prose {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  max-width: 520px;
+}
+
+.pixza-footer__prose p {
+  font-size: clamp(14px, 1.1vw, 16px);
+  line-height: 1.65;
+  color: #555555;
+  letter-spacing: 0.01em;
+}
+
+/* Bottom Bar */
+.pixza-footer__bottom {
+  position: relative;
+  z-index: 3;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-top: 24px;
+  border-top: 1px solid rgba(0, 0, 0, 0.08);
+  font-size: 13px;
+  color: #777777;
+  letter-spacing: 0.02em;
+}
+
+.pixza-footer__bottom a {
+  color: #777777;
+  text-decoration: none;
+  transition: color 0.2s ease;
+
+  &:hover {
+    color: #111111;
+  }
+}
+
+@media (max-width: 900px) {
+  .pixza-studio__container {
+    grid-template-columns: 1fr;
+  }
+
+  .pixza-footer__body {
+    grid-template-columns: 1fr;
+    gap: 36px;
+  }
+
+  .pixza-nav__links {
+    display: none;
+  }
+
+  .pixza-footer__bottom {
+    flex-direction: column;
+    gap: 12px;
+    text-align: center;
+  }
+}

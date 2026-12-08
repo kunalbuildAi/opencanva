@@ -1,0 +1,45 @@
+[1795693154] Starting Tauri app builder...
+[1795693154] App built successfully, entering run loop...
+[1795693154] App event: Ready
+[1795693154] App event: WindowEvent { label: "main", event: Resized(PhysicalSize { width: 1800, height: 1150 }) }
+[1795693154] App event: WindowEvent { label: "main", event: Resized(PhysicalSize { width: 1800, height: 1150 }) }
+[1795693154] App event: MainEventsCleared
+[1795693154] App event: WindowEvent { label: "main", event: Focused(true) }
+[1795693154] Window "main" event: Focused(true)
+[1795693154] App event: MainEventsCleared
+[1795693213] Starting Tauri app builder...
+[1795693213] App built successfully, entering run loop...
+[1795693213] App event: Ready
+[1795693213] App event: WindowEvent { label: "main", event: Resized(PhysicalSize { width: 1800, height: 1150 }) }
+[1795693213] App event: WindowEvent { label: "main", event: Resized(PhysicalSize { width: 1800, height: 1150 }) }
+[1795693213] App event: MainEventsCleared
+[1795693213] App event: WindowEvent { label: "main", event: Focused(true) }
+[1795693213] Window "main" event: Focused(true)
+[1795693213] App event: MainEventsCleared
+[1795693308] Starting Tauri app builder...
+[1795693308] App built successfully, entering run loop...
+[1795693308] App event: Ready
+[1795693308] App event: WindowEvent { label: "main", event: Resized(PhysicalSize { width: 1800, height: 1150 }) }
+[1795693308] App event: WindowEvent { label: "main", event: Resized(PhysicalSize { width: 1800, height: 1150 }) }
+[1795693308] App event: MainEventsCleared
+[1795693308] App event: WindowEvent { label: "main", event: Focused(true) }
+[1795693308] Window "main" event: Focused(true)
+[1795693308] App event: MainEventsCleared
+[1795693376] Starting Tauri app builder...
+[1795693376] App built successfully, entering run loop...
+[1795693376] App event: Ready
+[1795693376] App event: WindowEvent { label: "main", event: Resized(PhysicalSize { width: 1800, height: 1150 }) }
+[1795693376] App event: WindowEvent { label: "main", event: Resized(PhysicalSize { width: 1800, height: 1150 }) }
+[1795693376] App event: MainEventsCleared
+[1795693376] App event: WindowEvent { label: "main", event: Focused(true) }
+[1795693376] Window "main" event: Focused(true)
+[1795693376] App event: MainEventsCleared
+[1795693481] Starting Tauri app builder...
+[1795693481] App built successfully, entering run loop...
+[1795693482] App event: Ready
+[1795693482] App event: WindowEvent { label: "main", event: Resized(PhysicalSize { width: 1800, height: 1150 }) }
+[1795693482] App event: WindowEvent { label: "main", event: Resized(PhysicalSize { width: 1800, height: 1150 }) }
+[1795693482] App event: MainEventsCleared
+[1795693482] App event: WindowEvent { label: "main", event: Focused(true) }
+[1795693482] Window "main" event: Focused(true)
+[1795693482] App event: MainEventsCleared
