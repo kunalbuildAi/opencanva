@@ -34,17 +34,17 @@
     "openai-oauth:status": "openai-oauth status"
   },
   "dependencies": {
-    "hono": "^4.11.4"
+    "hono": "^4.13.23"
   },
   "devDependencies": {
-    "@biomejs/biome": "^2.3.11",
+    "@biomejs/biome": "^2.6.10",
     "@vitest/coverage-v8": "^4.0.17",
-    "concurrently": "^10.0.7",
+    "concurrently": "^10.1.0",
     "openai-oauth": "^2.0.0",
-    "turbo": "^2.7.4",
+    "turbo": "^2.11.13",
     "typescript": "^5.9.3",
     "vitest": "^4.0.17",
-    "wrangler": "^4.59.2"
+    "wrangler": "^4.171.0"
   },
   "pnpm": {
     "overrides": {
