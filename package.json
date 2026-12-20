@@ -2,6 +2,7 @@
   "name": "opencanva",
   "version": "1.0.0",
   "description": "OpenCanva — Open-source Canva design studio, multi-provider AI image generator, and visual node flow canvas.",
+  "license": "MIT",
   "private": true,
   "packageManager": "pnpm@10.25.0",
   "scripts": {

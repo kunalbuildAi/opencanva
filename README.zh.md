@@ -15,6 +15,7 @@
   <a href="#-界面预览"><img src="https://img.shields.io/badge/4%20Workspaces-Design%20%7C%20AI%20%7C%20Flow%20%7C%20Home-7D2AE8?style=for-the-badge" alt="4 Workspaces" /></a>
   <a href="#-api-调用"><img src="https://img.shields.io/badge/API-OpenAI%20Compatible-5A32FA?style=for-the-badge&logo=openai&logoColor=white" alt="OpenAI Compatible" /></a>
   <a href="./docs/zh/DEPLOYMENT.md"><img src="https://img.shields.io/badge/Deploy-Cloudflare%20%7C%20Docker%20%7C%20Vercel-F38020?style=for-the-badge&logo=cloudflare&logoColor=white" alt="Deploy" /></a>
+  <a href="./LICENSE"><img src="https://img.shields.io/badge/License-MIT-10B981?style=for-the-badge" alt="MIT License" /></a>
 </p>
 
 <p>
@@ -111,3 +112,9 @@ curl -X POST http://localhost:8787/v1/images/generations \
 ```
 
 更多说明请参阅 [API 文档](./docs/zh/API.md)、[服务商配置](./docs/zh/PROVIDERS.md) 与 [部署指南](./docs/zh/DEPLOYMENT.md)。
+
+---
+
+## 📄 开源协议与署名
+
+本项目基于 **[MIT License](./LICENSE)** 开源（作者：**[Kunal (@kunalbuildAi)](https://github.com/kunalbuildAi)**）。你可以自由地使用、修改、分发或用于任何个人与商业项目，但**必须在所有副本或实质性部分中保留原作者署名及版权声明**。

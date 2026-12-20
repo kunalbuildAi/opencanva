@@ -18,6 +18,7 @@
 </p>
 
 <p>
+  <a href="./LICENSE"><img src="https://img.shields.io/badge/License-MIT-10B981?style=flat-square" alt="MIT License" /></a>
   <img src="https://img.shields.io/badge/React-19-61DAFB?style=flat-square&logo=react&logoColor=black" alt="React 19" />
   <img src="https://img.shields.io/badge/TypeScript-5.9-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
   <img src="https://img.shields.io/badge/Hono-4-E36002?style=flat-square&logo=hono&logoColor=white" alt="Hono" />
@@ -204,6 +205,14 @@ See **[Deployment Guide](./docs/en/DEPLOYMENT.md)** for Cloudflare Pages + Worke
 | [docs/en/PROVIDERS.md](./docs/en/PROVIDERS.md) | Provider setup, token rotation & free tiers |
 | [docs/en/DEPLOYMENT.md](./docs/en/DEPLOYMENT.md) | Cloudflare, Vercel, Netlify & Docker deployment |
 | [docs/en/CONTRIBUTING.md](./docs/en/CONTRIBUTING.md) | Local dev setup & contribution guidelines |
+
+---
+
+## 📄 License & Attribution
+
+OpenCanva is released under the **[MIT License](./LICENSE)** by **[Kunal (@kunalbuildAi)](https://github.com/kunalbuildAi)**.
+
+You are free to use, modify, distribute, and build anything (including commercial projects) with OpenCanva, **as long as you keep the copyright and attribution notice crediting Kunal (`https://github.com/kunalbuildAi/opencanva`)** in your copies or substantial portions of the software.
 
 ---
 
