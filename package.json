@@ -44,7 +44,7 @@
     "concurrently": "^10.0.7",
     "openai-oauth": "^2.0.0",
     "turbo": "^2.7.4",
-    "typescript": "^5.9.3",
+    "typescript": "^7.1.2",
     "vitest": "^4.0.17",
     "wrangler": "^4.59.2"
   },
